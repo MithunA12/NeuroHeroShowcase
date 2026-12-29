@@ -1,21 +1,10 @@
+# NeuroHero web app
 
-### In the project directory terminal, you can run:
+The React front end for the NeuroHero demo. Setup, data and the prediction service are described in the [project README](../README.md).
 
-1.) `npm install`
+```bash
+npm install
+npm start
+```
 
-2.) `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.
-
-### Save your patient data in a directory, in the following format:
-C:\Users\[redacted]\[redacted]\files\i-care\2.0\training\0313
-
-"redacted" was used for privacy purposes
-
-### Instructions for Running The Web App:
-1.) Launch the app in development mode, as described above
-
-2.) Start the flask server, in the "predict_outcome" notebook
+The app opens at <http://localhost:3000> and expects the Flask service from `predict_outcome.ipynb` at `http://localhost:5000`. To use a different address, set `REACT_APP_API_BASE_URL` in `.env.local`.
