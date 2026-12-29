@@ -1,0 +1,13 @@
+# Patient data and derived files never belong in the repository
+data/
+*.pkl
+EEG_Features.h5
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS
+.DS_Store

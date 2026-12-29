@@ -1,0 +1,18 @@
+# Packages the notebooks import. Versions were not recorded when the work was
+# done in 2023; the saved model was written by TensorFlow/Keras 2.13.
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow==2.13.*
+wfdb
+resampy
+neurokit2
+eeglib
+matplotlib
+seaborn
+chart-studio
+flask
+flask-cors
+tables
+notebook
